@@ -1,0 +1,27 @@
+# Web Framework
+fastapi
+uvicorn[standard]
+python-multipart  # Required for file uploads
+
+# AI & LLM
+google-generativeai
+ollama
+pinecone
+langchain
+langchain-community
+langchain-ollama
+langchain-gemini
+langchain-text-splitters
+
+# Data Processing & Parsing
+pypdf
+pandas
+openpyxl          # Required for Excel (.xlsx) support
+python-dotenv
+pydantic-settings
+
+# Utilities
+aiohttp           # For async requests if needed
+python-jose[cryptography]  # For JWT/Security
+passlib[bcrypt]            # For password hashing
+PyJWT
